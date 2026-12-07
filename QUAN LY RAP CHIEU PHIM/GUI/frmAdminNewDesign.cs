@@ -15,6 +15,8 @@ namespace GUI
         {
             InitializeComponent();
             InitializeStyle();
+            // Dark title bar from the first frame, not only after a section has been opened.
+            Theme.EnableDarkCaption(this);
         }
 
         // Visual setup only: sidebar icons, active-item marker and the empty-state watermark.
