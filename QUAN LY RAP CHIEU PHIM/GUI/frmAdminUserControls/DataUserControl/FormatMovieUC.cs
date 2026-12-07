@@ -13,6 +13,8 @@ namespace GUI.frmAdminUserControls.DataUserControl
         public FormatMovieUC()
         {
             InitializeComponent();
+            GUI.UI.Theme.Apply(this);
+            AdminLayout.FitColumns(dtgvFormat, 80);
             LoadFormatMovie();
         }
 

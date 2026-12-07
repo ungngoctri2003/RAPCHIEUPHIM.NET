@@ -19,6 +19,7 @@ namespace GUI
         public frmAccountSettings(Account account)
         {
             InitializeComponent();
+            GUI.UI.Theme.Apply(this);
 
             LoginAccount = account;
         }

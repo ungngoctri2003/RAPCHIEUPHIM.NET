@@ -13,7 +13,31 @@ namespace GUI.frmAdminUserControls
         public AccountUC()
         {
             InitializeComponent();
+            GUI.UI.Theme.Apply(this);
+            lblAccountTypeHint.ForeColor = GUI.UI.Theme.Muted;
+            AdminLayout.FitColumns(dtgvAccount, 90);
+            dtgvAccount.CellFormatting += dtgvAccount_CellFormatting;
             LoadAccount();
+        }
+
+        // Display only: show the account type as a role name; the bound value stays 1 / 2.
+        private void dtgvAccount_CellFormatting(object sender, DataGridViewCellFormattingEventArgs e)
+        {
+            if (e.ColumnIndex < 0 || e.Value == null || e.Value == DBNull.Value)
+                return;
+            if (dtgvAccount.Columns[e.ColumnIndex].DataPropertyName != "Loại tài khoản")
+                return;
+
+            int accountType;
+            if (!int.TryParse(e.Value.ToString(), out accountType))
+                return;
+            if (accountType == 1)
+                e.Value = "Quản lý";
+            else if (accountType == 2)
+                e.Value = "Bán vé";
+            else
+                return;
+            e.FormattingApplied = true;
         }
 
         void LoadAccount()
@@ -160,7 +184,7 @@ namespace GUI.frmAdminUserControls
 			if (e.KeyCode == Keys.Enter)
 			{
 				btnSearchAccount.PerformClick();
-				e.SuppressKeyPress = true;//Tắt tiếng *ting của windows
+				e.SuppressKeyPress = true;// Suppress the Windows "ding" sound
 			}
 		}
 	}

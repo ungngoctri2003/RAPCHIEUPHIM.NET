@@ -13,6 +13,8 @@ namespace GUI.frmAdminUserControls
         public StaffUC()
         {
             InitializeComponent();
+            GUI.UI.Theme.Apply(this);
+            AdminLayout.FitColumns(dtgvStaff, 90);
             LoadStaff();
         }
         void LoadStaff()
@@ -43,7 +45,7 @@ namespace GUI.frmAdminUserControls
         }
 
 
-        //Thêm Staff
+        // Add staff
         void AddStaff(string id, string hoTen, DateTime ngaySinh, string diaChi, string sdt, int cmnd)
         {
             if (StaffDAO.InsertStaff(id, hoTen, ngaySinh, diaChi, sdt, cmnd))
@@ -67,7 +69,7 @@ namespace GUI.frmAdminUserControls
             LoadStaffList();
         }
 
-        //Sửa Staff
+        // Update staff
         void UpdateStaff(string id, string hoTen, DateTime ngaySinh, string diaChi, string sdt, int cmnd)
         {
             if (StaffDAO.UpdateStaff(id, hoTen, ngaySinh, diaChi, sdt, cmnd))
@@ -91,7 +93,7 @@ namespace GUI.frmAdminUserControls
             LoadStaffList();
         }
 
-        //Xóa Staff
+        // Delete staff
         void DeleteStaff(string id)
         {
             if (StaffDAO.DeleteStaff(id))
@@ -110,7 +112,7 @@ namespace GUI.frmAdminUserControls
             LoadStaffList();
         }
 
-        //Tìm kiếm Staff
+        // Search staff
         private void btnSearchStaff_Click(object sender, EventArgs e)
         {
             string staffName = txtSearchStaff.Text;
@@ -123,7 +125,7 @@ namespace GUI.frmAdminUserControls
             if (e.KeyCode == Keys.Enter)
             {
                 btnSearchStaff.PerformClick();
-                e.SuppressKeyPress = true;//Tắt tiếng *ting của windows
+                e.SuppressKeyPress = true;// Suppress the Windows "ding" sound
             }
         }
     }

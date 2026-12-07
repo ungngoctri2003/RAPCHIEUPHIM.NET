@@ -12,6 +12,8 @@ namespace GUI.frmAdminUserControls.DataUserControl
         public ShowTimesUC()
         {
             InitializeComponent();
+            GUI.UI.Theme.Apply(this);
+            AdminLayout.FitColumns(dtgvShowtime, 60);
             LoadShowtime();
         }
 
@@ -37,7 +39,8 @@ namespace GUI.frmAdminUserControls.DataUserControl
             txtShowtimeID.DataBindings.Add("Text", dtgvShowtime.DataSource, "Mã lịch chiếu", true, DataSourceUpdateMode.Never);
             dtmShowtimeDate.DataBindings.Add("Value", dtgvShowtime.DataSource, "Thời gian chiếu", true, DataSourceUpdateMode.Never);
             dtmShowtimeTime.DataBindings.Add("Value", dtgvShowtime.DataSource, "Thời gian chiếu", true, DataSourceUpdateMode.Never);
-            txtTicketPrice_Showtime.DataBindings.Add("Text", dtgvShowtime.DataSource, "Giá vé", true, DataSourceUpdateMode.Never);
+            // "0.##" drops the trailing ".0000" of the money column; the value still parses with float.Parse.
+            txtTicketPrice_Showtime.DataBindings.Add("Text", dtgvShowtime.DataSource, "Giá vé", true, DataSourceUpdateMode.Never, string.Empty, "0.##");
         }
         void LoadFormatMovieIntoComboBox()
         {
@@ -181,7 +184,7 @@ namespace GUI.frmAdminUserControls.DataUserControl
 			if (e.KeyCode == Keys.Enter)
 			{
 				btnSearchShowtime.PerformClick();
-				e.SuppressKeyPress = true;//Tắt tiếng *ting của windows
+				e.SuppressKeyPress = true;// Suppress the Windows "ding" sound
 			}
 		}
 	}

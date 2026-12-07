@@ -60,12 +60,12 @@
             this.panel61.Dock = System.Windows.Forms.DockStyle.Top;
             this.panel61.Location = new System.Drawing.Point(0, 0);
             this.panel61.Name = "panel61";
-            this.panel61.Size = new System.Drawing.Size(1161, 52);
+            this.panel61.Size = new System.Drawing.Size(838, 52);
             this.panel61.TabIndex = 10;
             // 
             // btnShowAllTicketsByShowTime
             // 
-            this.btnShowAllTicketsByShowTime.Location = new System.Drawing.Point(368, 3);
+            this.btnShowAllTicketsByShowTime.Location = new System.Drawing.Point(382, 3);
             this.btnShowAllTicketsByShowTime.Name = "btnShowAllTicketsByShowTime";
             this.btnShowAllTicketsByShowTime.Size = new System.Drawing.Size(116, 46);
             this.btnShowAllTicketsByShowTime.TabIndex = 5;
@@ -75,7 +75,7 @@
             // 
             // btnShowAllTicketsBoughtByShowTime
             // 
-            this.btnShowAllTicketsBoughtByShowTime.Location = new System.Drawing.Point(246, 3);
+            this.btnShowAllTicketsBoughtByShowTime.Location = new System.Drawing.Point(260, 3);
             this.btnShowAllTicketsBoughtByShowTime.Name = "btnShowAllTicketsBoughtByShowTime";
             this.btnShowAllTicketsBoughtByShowTime.Size = new System.Drawing.Size(116, 46);
             this.btnShowAllTicketsBoughtByShowTime.TabIndex = 4;
@@ -85,7 +85,7 @@
             // 
             // btnAddTicketsByShowTime
             // 
-            this.btnAddTicketsByShowTime.Location = new System.Drawing.Point(3, 3);
+            this.btnAddTicketsByShowTime.Location = new System.Drawing.Point(16, 3);
             this.btnAddTicketsByShowTime.Name = "btnAddTicketsByShowTime";
             this.btnAddTicketsByShowTime.Size = new System.Drawing.Size(116, 46);
             this.btnAddTicketsByShowTime.TabIndex = 0;
@@ -95,7 +95,7 @@
             // 
             // btnAllListShowTimes
             // 
-            this.btnAllListShowTimes.Location = new System.Drawing.Point(610, 3);
+            this.btnAllListShowTimes.Location = new System.Drawing.Point(626, 3);
             this.btnAllListShowTimes.Name = "btnAllListShowTimes";
             this.btnAllListShowTimes.Size = new System.Drawing.Size(116, 46);
             this.btnAllListShowTimes.TabIndex = 3;
@@ -105,7 +105,7 @@
             // 
             // btnShowShowTimeNotCreateTickets
             // 
-            this.btnShowShowTimeNotCreateTickets.Location = new System.Drawing.Point(489, 3);
+            this.btnShowShowTimeNotCreateTickets.Location = new System.Drawing.Point(504, 3);
             this.btnShowShowTimeNotCreateTickets.Name = "btnShowShowTimeNotCreateTickets";
             this.btnShowShowTimeNotCreateTickets.Size = new System.Drawing.Size(116, 46);
             this.btnShowShowTimeNotCreateTickets.TabIndex = 3;
@@ -115,7 +115,7 @@
             // 
             // btnDeleteTicketsByShowTime
             // 
-            this.btnDeleteTicketsByShowTime.Location = new System.Drawing.Point(124, 3);
+            this.btnDeleteTicketsByShowTime.Location = new System.Drawing.Point(138, 3);
             this.btnDeleteTicketsByShowTime.Name = "btnDeleteTicketsByShowTime";
             this.btnDeleteTicketsByShowTime.Size = new System.Drawing.Size(116, 46);
             this.btnDeleteTicketsByShowTime.TabIndex = 1;
@@ -127,10 +127,10 @@
             // 
             this.panel1.Controls.Add(this.lsvAllListShowTimes);
             this.panel1.Dock = System.Windows.Forms.DockStyle.Right;
-            this.panel1.Location = new System.Drawing.Point(644, 52);
+            this.panel1.Location = new System.Drawing.Point(378, 52);
             this.panel1.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
             this.panel1.Name = "panel1";
-            this.panel1.Size = new System.Drawing.Size(517, 466);
+            this.panel1.Size = new System.Drawing.Size(460, 524);
             this.panel1.TabIndex = 11;
             // 
             // lsvAllListShowTimes
@@ -143,10 +143,11 @@
             this.lsvAllListShowTimes.FullRowSelect = true;
             this.lsvAllListShowTimes.GridLines = true;
             this.lsvAllListShowTimes.HideSelection = false;
-            this.lsvAllListShowTimes.Location = new System.Drawing.Point(5, 6);
+            this.lsvAllListShowTimes.Location = new System.Drawing.Point(0, 0);
             this.lsvAllListShowTimes.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
+            this.lsvAllListShowTimes.Dock = System.Windows.Forms.DockStyle.Fill;
             this.lsvAllListShowTimes.Name = "lsvAllListShowTimes";
-            this.lsvAllListShowTimes.Size = new System.Drawing.Size(498, 459);
+            this.lsvAllListShowTimes.Size = new System.Drawing.Size(460, 524);
             this.lsvAllListShowTimes.TabIndex = 9;
             this.lsvAllListShowTimes.UseCompatibleStateImageBehavior = false;
             this.lsvAllListShowTimes.View = System.Windows.Forms.View.Details;
@@ -155,22 +156,22 @@
             // columnHeader1
             // 
             this.columnHeader1.Text = "Tên Phòng Chiếu";
-            this.columnHeader1.Width = 120;
+            this.columnHeader1.Width = 130;
             // 
             // columnHeader2
             // 
             this.columnHeader2.Text = "Tên Phim";
-            this.columnHeader2.Width = 150;
+            this.columnHeader2.Width = 115;
             // 
             // columnHeader3
             // 
             this.columnHeader3.Text = "Thời Gian";
-            this.columnHeader3.Width = 150;
+            this.columnHeader3.Width = 120;
             // 
             // columnHeader4
             // 
             this.columnHeader4.Text = "Trạng Thái";
-            this.columnHeader4.Width = 100;
+            this.columnHeader4.Width = 95;
             // 
             // dtgvTicket
             // 
@@ -181,7 +182,7 @@
             this.dtgvTicket.Dock = System.Windows.Forms.DockStyle.Fill;
             this.dtgvTicket.Location = new System.Drawing.Point(0, 52);
             this.dtgvTicket.Name = "dtgvTicket";
-            this.dtgvTicket.Size = new System.Drawing.Size(644, 466);
+            this.dtgvTicket.Size = new System.Drawing.Size(378, 524);
             this.dtgvTicket.TabIndex = 12;
             // 
             // TicketsUC
@@ -193,7 +194,7 @@
             this.Controls.Add(this.panel61);
             this.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
             this.Name = "TicketsUC";
-            this.Size = new System.Drawing.Size(1161, 518);
+            this.Size = new System.Drawing.Size(838, 576);
             this.panel61.ResumeLayout(false);
             this.panel1.ResumeLayout(false);
             ((System.ComponentModel.ISupportInitialize)(this.dtgvTicket)).EndInit();

@@ -15,7 +15,25 @@ namespace GUI.frmAdminUserControls.DataUserControl
         public MovieUC()
         {
             InitializeComponent();
+            GUI.UI.Theme.Apply(this);
+            InitializeGridStyle();
             LoadMovie();
+        }
+
+        // Presentation only: readable columns and no broken-image icons in the grid.
+        void InitializeGridStyle()
+        {
+            AdminLayout.FitColumns(dtgvMovie, 60);
+            dtgvMovie.DataBindingComplete += (s, e) =>
+            {
+                // The poster is already shown in picFilm; a thumbnail column only adds noise.
+                DataGridViewColumn poster = dtgvMovie.Columns["Áp Phích"];
+                if (poster != null)
+                {
+                    poster.DefaultCellStyle.NullValue = null;
+                    poster.Visible = false;
+                }
+            };
         }
 
         void LoadMovie()

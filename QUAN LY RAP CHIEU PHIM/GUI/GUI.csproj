@@ -293,6 +293,9 @@
       <DependentUpon>frmCustomer.cs</DependentUpon>
     </Compile>
     <Compile Include="Program.cs" />
+    <Compile Include="UI\Icons.cs" />
+    <Compile Include="UI\SeatButton.cs" />
+    <Compile Include="UI\Theme.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
     <EmbeddedResource Include="frmAccountSettings.resx">
       <DependentUpon>frmAccountSettings.cs</DependentUpon>

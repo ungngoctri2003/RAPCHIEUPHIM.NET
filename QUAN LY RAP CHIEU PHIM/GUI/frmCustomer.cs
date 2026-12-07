@@ -12,6 +12,7 @@ namespace GUI
         public frmCustomer()
         {
             InitializeComponent();
+            GUI.UI.Theme.Apply(this);
         }
 
         public Customer customer;

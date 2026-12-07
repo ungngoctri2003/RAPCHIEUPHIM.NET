@@ -10,6 +10,7 @@ namespace GUI
         public frmConnectData()
         {
             InitializeComponent();
+            GUI.UI.Theme.Apply(this);
 
             if (Properties.Settings.Default.DataSource != string.Empty && Properties.Settings.Default.InitialCatalog != string.Empty)
             {
@@ -62,6 +63,10 @@ namespace GUI
             if (result)
             {
                 MessageBox.Show("KẾT NỐI THÀNH CÔNG", "THÔNG BÁO");
+                // Connection works: close the dialog so the user can continue.
+                DialogResult = DialogResult.OK;
+                this.Close();
+                return;
             }
             else
                 MessageBox.Show("KẾT NỐI THẤT BẠI", "THÔNG BÁO");

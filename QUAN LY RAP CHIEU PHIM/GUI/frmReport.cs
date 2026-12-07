@@ -20,6 +20,7 @@ namespace GUI
         public frmReport(string idMovie, DateTime fromDate, DateTime toDate)
         {
             InitializeComponent();
+            GUI.UI.Theme.Apply(this);
             movieID = idMovie;
             FromDate = fromDate;
             ToDate = toDate;

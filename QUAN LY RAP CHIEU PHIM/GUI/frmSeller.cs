@@ -12,8 +12,40 @@ namespace GUI
         public frmSeller()
         {
             InitializeComponent();
+            GUI.UI.Theme.Apply(this);
+            CreateEmptyStateLabel();
             dtpThoiGian.Value = DateTime.Now;
             LoadMovie(dtpThoiGian.Value);
+        }
+
+        private Label lblEmptyState;
+
+        // Overlay shown on top of the showtime list while it has no rows.
+        private void CreateEmptyStateLabel()
+        {
+            lblEmptyState = new Label
+            {
+                Text = "Không có suất chiếu cho ngày này",
+                AutoSize = false,
+                TextAlign = System.Drawing.ContentAlignment.MiddleCenter,
+                BackColor = GUI.UI.Theme.Surface,
+                ForeColor = GUI.UI.Theme.Muted,
+                Font = GUI.UI.Theme.MakeFont(12f, System.Drawing.FontStyle.Italic),
+                Size = new System.Drawing.Size(Math.Max(100, panel5.Width - 40), 60),
+                Anchor = AnchorStyles.Left | AnchorStyles.Right,
+                Visible = false
+            };
+            lblEmptyState.Location = new System.Drawing.Point(
+                (panel5.Width - lblEmptyState.Width) / 2,
+                (panel5.Height - lblEmptyState.Height) / 2);
+            panel5.Controls.Add(lblEmptyState);
+            lblEmptyState.BringToFront();
+        }
+
+        private void UpdateEmptyState()
+        {
+            if (lblEmptyState != null)
+                lblEmptyState.Visible = lvLichChieu.Items.Count == 0;
         }
 
         private void frmSeller_Load(object sender, EventArgs e)
@@ -26,6 +58,13 @@ namespace GUI
         {
             cboFilmName.DataSource = MovieDAO.GetListMovieByDate(date);
             cboFilmName.DisplayMember = "Name";
+            if (cboFilmName.Items.Count == 0)
+            {
+                // No movie on this date: drop the formats and showtimes left from the previous date.
+                cboFormatFilm.DataSource = null;
+                lvLichChieu.Items.Clear();
+            }
+            UpdateEmptyState();
         }
 
         private void cboFilmName_SelectedIndexChanged(object sender, EventArgs e)
@@ -38,6 +77,7 @@ namespace GUI
                 cboFormatFilm.DataSource = FormatMovieDAO.GetListFormatMovieByMovie(movie.ID);
                 cboFormatFilm.DisplayMember = "ScreenTypeName";
             }
+            UpdateEmptyState();
         }
 
         private void cboFormatFilm_SelectedIndexChanged(object sender, EventArgs e)
@@ -80,6 +120,7 @@ namespace GUI
 
                 lvLichChieu.Items.Add(lvi);
             }
+            UpdateEmptyState();
         }
 
         private void timer1_Tick(object sender, EventArgs e)

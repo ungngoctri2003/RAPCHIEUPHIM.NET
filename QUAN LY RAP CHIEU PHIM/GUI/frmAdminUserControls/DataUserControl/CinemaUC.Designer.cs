@@ -81,24 +81,24 @@
             this.panel33.Dock = System.Windows.Forms.DockStyle.Top;
             this.panel33.Location = new System.Drawing.Point(0, 0);
             this.panel33.Name = "panel33";
-            this.panel33.Size = new System.Drawing.Size(1088, 52);
+            this.panel33.Size = new System.Drawing.Size(838, 52);
             this.panel33.TabIndex = 10;
             // 
             // btnShowCinema
             // 
-            this.btnShowCinema.Location = new System.Drawing.Point(246, 3);
+            this.btnShowCinema.Location = new System.Drawing.Point(328, 9);
             this.btnShowCinema.Name = "btnShowCinema";
-            this.btnShowCinema.Size = new System.Drawing.Size(75, 46);
+            this.btnShowCinema.Size = new System.Drawing.Size(96, 34);
             this.btnShowCinema.TabIndex = 3;
             this.btnShowCinema.Text = "Xem";
             this.btnShowCinema.UseVisualStyleBackColor = true;
-            this.btnShowCinema.Click += new System.EventHandler(this.btnDeleteCinema_Click);
+            this.btnShowCinema.Click += new System.EventHandler(this.btnShowCinema_Click);
             // 
             // btnUpdateCinema
             // 
-            this.btnUpdateCinema.Location = new System.Drawing.Point(165, 3);
+            this.btnUpdateCinema.Location = new System.Drawing.Point(120, 9);
             this.btnUpdateCinema.Name = "btnUpdateCinema";
-            this.btnUpdateCinema.Size = new System.Drawing.Size(75, 46);
+            this.btnUpdateCinema.Size = new System.Drawing.Size(96, 34);
             this.btnUpdateCinema.TabIndex = 2;
             this.btnUpdateCinema.Text = "Sửa";
             this.btnUpdateCinema.UseVisualStyleBackColor = true;
@@ -106,9 +106,9 @@
             // 
             // btnDeleteCinema
             // 
-            this.btnDeleteCinema.Location = new System.Drawing.Point(84, 3);
+            this.btnDeleteCinema.Location = new System.Drawing.Point(224, 9);
             this.btnDeleteCinema.Name = "btnDeleteCinema";
-            this.btnDeleteCinema.Size = new System.Drawing.Size(75, 46);
+            this.btnDeleteCinema.Size = new System.Drawing.Size(96, 34);
             this.btnDeleteCinema.TabIndex = 1;
             this.btnDeleteCinema.Text = "Xóa";
             this.btnDeleteCinema.UseVisualStyleBackColor = true;
@@ -116,9 +116,9 @@
             // 
             // btnInsertCinema
             // 
-            this.btnInsertCinema.Location = new System.Drawing.Point(3, 3);
+            this.btnInsertCinema.Location = new System.Drawing.Point(16, 9);
             this.btnInsertCinema.Name = "btnInsertCinema";
-            this.btnInsertCinema.Size = new System.Drawing.Size(75, 46);
+            this.btnInsertCinema.Size = new System.Drawing.Size(96, 34);
             this.btnInsertCinema.TabIndex = 0;
             this.btnInsertCinema.Text = "Thêm";
             this.btnInsertCinema.UseVisualStyleBackColor = true;
@@ -134,36 +134,38 @@
             this.panel2.Controls.Add(this.panel31);
             this.panel2.Controls.Add(this.panel32);
             this.panel2.Dock = System.Windows.Forms.DockStyle.Right;
-            this.panel2.Location = new System.Drawing.Point(755, 0);
+            this.panel2.Location = new System.Drawing.Point(538, 0);
             this.panel2.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
+            this.panel2.BackColor = System.Drawing.Color.White;
             this.panel2.Name = "panel2";
-            this.panel2.Size = new System.Drawing.Size(333, 466);
+            this.panel2.Size = new System.Drawing.Size(300, 524);
             this.panel2.TabIndex = 0;
             // 
             // panel6
             // 
             this.panel6.Controls.Add(this.cboCinemaScreenType);
             this.panel6.Controls.Add(this.lblScreenType);
-            this.panel6.Location = new System.Drawing.Point(13, 103);
+            this.panel6.Location = new System.Drawing.Point(10, 100);
             this.panel6.Name = "panel6";
-            this.panel6.Size = new System.Drawing.Size(309, 44);
+            this.panel6.Size = new System.Drawing.Size(284, 44);
             this.panel6.TabIndex = 4;
             // 
             // cboCinemaScreenType
             // 
             this.cboCinemaScreenType.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList;
             this.cboCinemaScreenType.FormattingEnabled = true;
-            this.cboCinemaScreenType.Location = new System.Drawing.Point(132, 9);
+            this.cboCinemaScreenType.Location = new System.Drawing.Point(126, 9);
             this.cboCinemaScreenType.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
+            this.cboCinemaScreenType.Font = new System.Drawing.Font("Segoe UI", 10F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.cboCinemaScreenType.Name = "cboCinemaScreenType";
-            this.cboCinemaScreenType.Size = new System.Drawing.Size(162, 21);
+            this.cboCinemaScreenType.Size = new System.Drawing.Size(150, 25);
             this.cboCinemaScreenType.TabIndex = 1;
             // 
             // lblScreenType
             // 
             this.lblScreenType.AutoSize = true;
-            this.lblScreenType.Font = new System.Drawing.Font("Arial", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(163)));
-            this.lblScreenType.Location = new System.Drawing.Point(3, 9);
+            this.lblScreenType.Font = new System.Drawing.Font("Segoe UI", 10F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lblScreenType.Location = new System.Drawing.Point(3, 12);
             this.lblScreenType.Name = "lblScreenType";
             this.lblScreenType.Size = new System.Drawing.Size(85, 19);
             this.lblScreenType.TabIndex = 0;
@@ -173,23 +175,24 @@
             // 
             this.panel15.Controls.Add(this.txtSeatsPerRow);
             this.panel15.Controls.Add(this.lblSeatsPerRow);
-            this.panel15.Location = new System.Drawing.Point(13, 305);
+            this.panel15.Location = new System.Drawing.Point(10, 284);
             this.panel15.Name = "panel15";
-            this.panel15.Size = new System.Drawing.Size(309, 44);
+            this.panel15.Size = new System.Drawing.Size(284, 44);
             this.panel15.TabIndex = 5;
             // 
             // txtSeatsPerRow
             // 
-            this.txtSeatsPerRow.Location = new System.Drawing.Point(132, 9);
+            this.txtSeatsPerRow.Location = new System.Drawing.Point(126, 9);
+            this.txtSeatsPerRow.Font = new System.Drawing.Font("Segoe UI", 10F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.txtSeatsPerRow.Name = "txtSeatsPerRow";
-            this.txtSeatsPerRow.Size = new System.Drawing.Size(162, 20);
+            this.txtSeatsPerRow.Size = new System.Drawing.Size(150, 25);
             this.txtSeatsPerRow.TabIndex = 1;
             // 
             // lblSeatsPerRow
             // 
             this.lblSeatsPerRow.AutoSize = true;
-            this.lblSeatsPerRow.Font = new System.Drawing.Font("Arial", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(163)));
-            this.lblSeatsPerRow.Location = new System.Drawing.Point(3, 9);
+            this.lblSeatsPerRow.Font = new System.Drawing.Font("Segoe UI", 10F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lblSeatsPerRow.Location = new System.Drawing.Point(3, 12);
             this.lblSeatsPerRow.Name = "lblSeatsPerRow";
             this.lblSeatsPerRow.Size = new System.Drawing.Size(121, 19);
             this.lblSeatsPerRow.TabIndex = 0;
@@ -199,23 +202,24 @@
             // 
             this.panel12.Controls.Add(this.txtNumberOfRows);
             this.panel12.Controls.Add(this.lblNumberOfRows);
-            this.panel12.Location = new System.Drawing.Point(13, 254);
+            this.panel12.Location = new System.Drawing.Point(10, 238);
             this.panel12.Name = "panel12";
-            this.panel12.Size = new System.Drawing.Size(309, 44);
+            this.panel12.Size = new System.Drawing.Size(284, 44);
             this.panel12.TabIndex = 6;
             // 
             // txtNumberOfRows
             // 
-            this.txtNumberOfRows.Location = new System.Drawing.Point(132, 11);
+            this.txtNumberOfRows.Location = new System.Drawing.Point(126, 9);
+            this.txtNumberOfRows.Font = new System.Drawing.Font("Segoe UI", 10F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.txtNumberOfRows.Name = "txtNumberOfRows";
-            this.txtNumberOfRows.Size = new System.Drawing.Size(162, 20);
+            this.txtNumberOfRows.Size = new System.Drawing.Size(150, 25);
             this.txtNumberOfRows.TabIndex = 1;
             // 
             // lblNumberOfRows
             // 
             this.lblNumberOfRows.AutoSize = true;
-            this.lblNumberOfRows.Font = new System.Drawing.Font("Arial", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(163)));
-            this.lblNumberOfRows.Location = new System.Drawing.Point(3, 9);
+            this.lblNumberOfRows.Font = new System.Drawing.Font("Segoe UI", 10F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lblNumberOfRows.Location = new System.Drawing.Point(3, 12);
             this.lblNumberOfRows.Name = "lblNumberOfRows";
             this.lblNumberOfRows.Size = new System.Drawing.Size(112, 19);
             this.lblNumberOfRows.TabIndex = 0;
@@ -225,23 +229,24 @@
             // 
             this.panel9.Controls.Add(this.txtCinemaStatus);
             this.panel9.Controls.Add(this.lblCinemaStatus);
-            this.panel9.Location = new System.Drawing.Point(13, 204);
+            this.panel9.Location = new System.Drawing.Point(10, 192);
             this.panel9.Name = "panel9";
-            this.panel9.Size = new System.Drawing.Size(309, 44);
+            this.panel9.Size = new System.Drawing.Size(284, 44);
             this.panel9.TabIndex = 7;
             // 
             // txtCinemaStatus
             // 
-            this.txtCinemaStatus.Location = new System.Drawing.Point(132, 11);
+            this.txtCinemaStatus.Location = new System.Drawing.Point(126, 9);
+            this.txtCinemaStatus.Font = new System.Drawing.Font("Segoe UI", 10F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.txtCinemaStatus.Name = "txtCinemaStatus";
-            this.txtCinemaStatus.Size = new System.Drawing.Size(162, 20);
+            this.txtCinemaStatus.Size = new System.Drawing.Size(150, 25);
             this.txtCinemaStatus.TabIndex = 1;
             // 
             // lblCinemaStatus
             // 
             this.lblCinemaStatus.AutoSize = true;
-            this.lblCinemaStatus.Font = new System.Drawing.Font("Arial", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(163)));
-            this.lblCinemaStatus.Location = new System.Drawing.Point(3, 9);
+            this.lblCinemaStatus.Font = new System.Drawing.Font("Segoe UI", 10F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lblCinemaStatus.Location = new System.Drawing.Point(3, 12);
             this.lblCinemaStatus.Name = "lblCinemaStatus";
             this.lblCinemaStatus.Size = new System.Drawing.Size(93, 19);
             this.lblCinemaStatus.TabIndex = 0;
@@ -251,23 +256,24 @@
             // 
             this.panel8.Controls.Add(this.txtCinemaSeats);
             this.panel8.Controls.Add(this.lblCinemaSeats);
-            this.panel8.Location = new System.Drawing.Point(13, 154);
+            this.panel8.Location = new System.Drawing.Point(10, 146);
             this.panel8.Name = "panel8";
-            this.panel8.Size = new System.Drawing.Size(309, 44);
+            this.panel8.Size = new System.Drawing.Size(284, 44);
             this.panel8.TabIndex = 8;
             // 
             // txtCinemaSeats
             // 
-            this.txtCinemaSeats.Location = new System.Drawing.Point(132, 11);
+            this.txtCinemaSeats.Location = new System.Drawing.Point(126, 9);
+            this.txtCinemaSeats.Font = new System.Drawing.Font("Segoe UI", 10F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.txtCinemaSeats.Name = "txtCinemaSeats";
-            this.txtCinemaSeats.Size = new System.Drawing.Size(162, 20);
+            this.txtCinemaSeats.Size = new System.Drawing.Size(150, 25);
             this.txtCinemaSeats.TabIndex = 1;
             // 
             // lblCinemaSeats
             // 
             this.lblCinemaSeats.AutoSize = true;
-            this.lblCinemaSeats.Font = new System.Drawing.Font("Arial", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(163)));
-            this.lblCinemaSeats.Location = new System.Drawing.Point(3, 9);
+            this.lblCinemaSeats.Font = new System.Drawing.Font("Segoe UI", 10F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lblCinemaSeats.Location = new System.Drawing.Point(3, 12);
             this.lblCinemaSeats.Name = "lblCinemaSeats";
             this.lblCinemaSeats.Size = new System.Drawing.Size(107, 19);
             this.lblCinemaSeats.TabIndex = 0;
@@ -277,23 +283,24 @@
             // 
             this.panel31.Controls.Add(this.txtCinemaName);
             this.panel31.Controls.Add(this.lblCinemaName);
-            this.panel31.Location = new System.Drawing.Point(13, 53);
+            this.panel31.Location = new System.Drawing.Point(10, 54);
             this.panel31.Name = "panel31";
-            this.panel31.Size = new System.Drawing.Size(309, 44);
+            this.panel31.Size = new System.Drawing.Size(284, 44);
             this.panel31.TabIndex = 9;
             // 
             // txtCinemaName
             // 
-            this.txtCinemaName.Location = new System.Drawing.Point(132, 11);
+            this.txtCinemaName.Location = new System.Drawing.Point(126, 9);
+            this.txtCinemaName.Font = new System.Drawing.Font("Segoe UI", 10F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.txtCinemaName.Name = "txtCinemaName";
-            this.txtCinemaName.Size = new System.Drawing.Size(162, 20);
+            this.txtCinemaName.Size = new System.Drawing.Size(150, 25);
             this.txtCinemaName.TabIndex = 1;
             // 
             // lblCinemaName
             // 
             this.lblCinemaName.AutoSize = true;
-            this.lblCinemaName.Font = new System.Drawing.Font("Arial", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(163)));
-            this.lblCinemaName.Location = new System.Drawing.Point(3, 9);
+            this.lblCinemaName.Font = new System.Drawing.Font("Segoe UI", 10F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lblCinemaName.Location = new System.Drawing.Point(3, 12);
             this.lblCinemaName.Name = "lblCinemaName";
             this.lblCinemaName.Size = new System.Drawing.Size(98, 19);
             this.lblCinemaName.TabIndex = 0;
@@ -303,24 +310,25 @@
             // 
             this.panel32.Controls.Add(this.txtCinemaID);
             this.panel32.Controls.Add(this.lblCinemaID);
-            this.panel32.Location = new System.Drawing.Point(13, 3);
+            this.panel32.Location = new System.Drawing.Point(10, 8);
             this.panel32.Name = "panel32";
-            this.panel32.Size = new System.Drawing.Size(309, 44);
+            this.panel32.Size = new System.Drawing.Size(284, 44);
             this.panel32.TabIndex = 3;
             // 
             // txtCinemaID
             // 
-            this.txtCinemaID.Location = new System.Drawing.Point(132, 13);
+            this.txtCinemaID.Location = new System.Drawing.Point(126, 9);
+            this.txtCinemaID.Font = new System.Drawing.Font("Segoe UI", 10F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.txtCinemaID.Name = "txtCinemaID";
-            this.txtCinemaID.Size = new System.Drawing.Size(163, 20);
+            this.txtCinemaID.Size = new System.Drawing.Size(150, 25);
             this.txtCinemaID.TabIndex = 1;
             this.txtCinemaID.TextChanged += new System.EventHandler(this.txtCinemaID_TextChanged);
             // 
             // lblCinemaID
             // 
             this.lblCinemaID.AutoSize = true;
-            this.lblCinemaID.Font = new System.Drawing.Font("Arial", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(163)));
-            this.lblCinemaID.Location = new System.Drawing.Point(3, 11);
+            this.lblCinemaID.Font = new System.Drawing.Font("Segoe UI", 10F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lblCinemaID.Location = new System.Drawing.Point(3, 12);
             this.lblCinemaID.Name = "lblCinemaID";
             this.lblCinemaID.Size = new System.Drawing.Size(91, 19);
             this.lblCinemaID.TabIndex = 0;
@@ -334,7 +342,7 @@
             this.panel1.Location = new System.Drawing.Point(0, 52);
             this.panel1.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
             this.panel1.Name = "panel1";
-            this.panel1.Size = new System.Drawing.Size(1088, 466);
+            this.panel1.Size = new System.Drawing.Size(838, 524);
             this.panel1.TabIndex = 11;
             // 
             // dtgvCinema
@@ -347,7 +355,7 @@
             this.dtgvCinema.Location = new System.Drawing.Point(0, 0);
             this.dtgvCinema.Name = "dtgvCinema";
             this.dtgvCinema.ReadOnly = true;
-            this.dtgvCinema.Size = new System.Drawing.Size(755, 466);
+            this.dtgvCinema.Size = new System.Drawing.Size(538, 524);
             this.dtgvCinema.TabIndex = 1;
             // 
             // CinemaUC
@@ -358,7 +366,7 @@
             this.Controls.Add(this.panel33);
             this.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
             this.Name = "CinemaUC";
-            this.Size = new System.Drawing.Size(1088, 518);
+            this.Size = new System.Drawing.Size(838, 576);
             this.panel33.ResumeLayout(false);
             this.panel2.ResumeLayout(false);
             this.panel6.ResumeLayout(false);

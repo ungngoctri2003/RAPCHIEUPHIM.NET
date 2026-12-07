@@ -64,14 +64,14 @@
             this.panel1.Location = new System.Drawing.Point(0, 0);
             this.panel1.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
             this.panel1.Name = "panel1";
-            this.panel1.Size = new System.Drawing.Size(925, 59);
+            this.panel1.Size = new System.Drawing.Size(838, 52);
             this.panel1.TabIndex = 2;
             // 
             // btnShowScreenType
             // 
-            this.btnShowScreenType.Location = new System.Drawing.Point(249, 3);
+            this.btnShowScreenType.Location = new System.Drawing.Point(328, 9);
             this.btnShowScreenType.Name = "btnShowScreenType";
-            this.btnShowScreenType.Size = new System.Drawing.Size(75, 46);
+            this.btnShowScreenType.Size = new System.Drawing.Size(96, 34);
             this.btnShowScreenType.TabIndex = 7;
             this.btnShowScreenType.Text = "Xem";
             this.btnShowScreenType.UseVisualStyleBackColor = true;
@@ -79,9 +79,9 @@
             // 
             // btnUpdateScreenType
             // 
-            this.btnUpdateScreenType.Location = new System.Drawing.Point(168, 3);
+            this.btnUpdateScreenType.Location = new System.Drawing.Point(120, 9);
             this.btnUpdateScreenType.Name = "btnUpdateScreenType";
-            this.btnUpdateScreenType.Size = new System.Drawing.Size(75, 46);
+            this.btnUpdateScreenType.Size = new System.Drawing.Size(96, 34);
             this.btnUpdateScreenType.TabIndex = 6;
             this.btnUpdateScreenType.Text = "Sửa";
             this.btnUpdateScreenType.UseVisualStyleBackColor = true;
@@ -89,9 +89,9 @@
             // 
             // btnDeleteScreenType
             // 
-            this.btnDeleteScreenType.Location = new System.Drawing.Point(87, 3);
+            this.btnDeleteScreenType.Location = new System.Drawing.Point(224, 9);
             this.btnDeleteScreenType.Name = "btnDeleteScreenType";
-            this.btnDeleteScreenType.Size = new System.Drawing.Size(75, 46);
+            this.btnDeleteScreenType.Size = new System.Drawing.Size(96, 34);
             this.btnDeleteScreenType.TabIndex = 5;
             this.btnDeleteScreenType.Text = "Xóa";
             this.btnDeleteScreenType.UseVisualStyleBackColor = true;
@@ -99,9 +99,9 @@
             // 
             // btnInsertScreenType
             // 
-            this.btnInsertScreenType.Location = new System.Drawing.Point(6, 3);
+            this.btnInsertScreenType.Location = new System.Drawing.Point(16, 9);
             this.btnInsertScreenType.Name = "btnInsertScreenType";
-            this.btnInsertScreenType.Size = new System.Drawing.Size(75, 46);
+            this.btnInsertScreenType.Size = new System.Drawing.Size(96, 34);
             this.btnInsertScreenType.TabIndex = 4;
             this.btnInsertScreenType.Text = "Thêm";
             this.btnInsertScreenType.UseVisualStyleBackColor = true;
@@ -112,10 +112,10 @@
             this.panel2.Controls.Add(this.panel4);
             this.panel2.Controls.Add(this.panel3);
             this.panel2.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.panel2.Location = new System.Drawing.Point(0, 59);
+            this.panel2.Location = new System.Drawing.Point(0, 52);
             this.panel2.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
             this.panel2.Name = "panel2";
-            this.panel2.Size = new System.Drawing.Size(925, 459);
+            this.panel2.Size = new System.Drawing.Size(838, 524);
             this.panel2.TabIndex = 3;
             // 
             // panel4
@@ -124,33 +124,34 @@
             this.panel4.Controls.Add(this.panel20);
             this.panel4.Controls.Add(this.panel21);
             this.panel4.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.panel4.Location = new System.Drawing.Point(584, 0);
+            this.panel4.Location = new System.Drawing.Point(480, 0);
             this.panel4.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
             this.panel4.Name = "panel4";
-            this.panel4.Size = new System.Drawing.Size(341, 459);
+            this.panel4.Size = new System.Drawing.Size(358, 524);
             this.panel4.TabIndex = 1;
             // 
             // panel20
             // 
             this.panel20.Controls.Add(this.txtScreenTypeName);
             this.panel20.Controls.Add(this.lblScreenTypeName);
-            this.panel20.Location = new System.Drawing.Point(18, 53);
+            this.panel20.Location = new System.Drawing.Point(10, 54);
             this.panel20.Name = "panel20";
-            this.panel20.Size = new System.Drawing.Size(293, 44);
+            this.panel20.Size = new System.Drawing.Size(336, 44);
             this.panel20.TabIndex = 4;
             // 
             // txtScreenTypeName
             // 
-            this.txtScreenTypeName.Location = new System.Drawing.Point(142, 11);
+            this.txtScreenTypeName.Location = new System.Drawing.Point(140, 9);
+            this.txtScreenTypeName.Font = new System.Drawing.Font("Segoe UI", 10F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.txtScreenTypeName.Name = "txtScreenTypeName";
-            this.txtScreenTypeName.Size = new System.Drawing.Size(145, 20);
+            this.txtScreenTypeName.Size = new System.Drawing.Size(186, 25);
             this.txtScreenTypeName.TabIndex = 1;
             // 
             // lblScreenTypeName
             // 
             this.lblScreenTypeName.AutoSize = true;
-            this.lblScreenTypeName.Font = new System.Drawing.Font("Arial", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(163)));
-            this.lblScreenTypeName.Location = new System.Drawing.Point(3, 9);
+            this.lblScreenTypeName.Font = new System.Drawing.Font("Segoe UI", 10F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lblScreenTypeName.Location = new System.Drawing.Point(3, 12);
             this.lblScreenTypeName.Name = "lblScreenTypeName";
             this.lblScreenTypeName.Size = new System.Drawing.Size(119, 19);
             this.lblScreenTypeName.TabIndex = 0;
@@ -160,23 +161,24 @@
             // 
             this.panel21.Controls.Add(this.txtScreenTypeID);
             this.panel21.Controls.Add(this.lblScreenTypeID);
-            this.panel21.Location = new System.Drawing.Point(18, 3);
+            this.panel21.Location = new System.Drawing.Point(10, 8);
             this.panel21.Name = "panel21";
-            this.panel21.Size = new System.Drawing.Size(293, 44);
+            this.panel21.Size = new System.Drawing.Size(336, 44);
             this.panel21.TabIndex = 3;
             // 
             // txtScreenTypeID
             // 
-            this.txtScreenTypeID.Location = new System.Drawing.Point(142, 11);
+            this.txtScreenTypeID.Location = new System.Drawing.Point(140, 9);
+            this.txtScreenTypeID.Font = new System.Drawing.Font("Segoe UI", 10F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.txtScreenTypeID.Name = "txtScreenTypeID";
-            this.txtScreenTypeID.Size = new System.Drawing.Size(145, 20);
+            this.txtScreenTypeID.Size = new System.Drawing.Size(186, 25);
             this.txtScreenTypeID.TabIndex = 1;
             // 
             // lblScreenTypeID
             // 
             this.lblScreenTypeID.AutoSize = true;
-            this.lblScreenTypeID.Font = new System.Drawing.Font("Arial", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(163)));
-            this.lblScreenTypeID.Location = new System.Drawing.Point(3, 9);
+            this.lblScreenTypeID.Font = new System.Drawing.Font("Segoe UI", 10F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lblScreenTypeID.Location = new System.Drawing.Point(3, 12);
             this.lblScreenTypeID.Name = "lblScreenTypeID";
             this.lblScreenTypeID.Size = new System.Drawing.Size(143, 19);
             this.lblScreenTypeID.TabIndex = 0;
@@ -189,7 +191,7 @@
             this.panel3.Location = new System.Drawing.Point(0, 0);
             this.panel3.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
             this.panel3.Name = "panel3";
-            this.panel3.Size = new System.Drawing.Size(584, 459);
+            this.panel3.Size = new System.Drawing.Size(480, 524);
             this.panel3.TabIndex = 0;
             // 
             // dtgvScreenType
@@ -202,7 +204,7 @@
             this.dtgvScreenType.Location = new System.Drawing.Point(0, 0);
             this.dtgvScreenType.Name = "dtgvScreenType";
             this.dtgvScreenType.ReadOnly = true;
-            this.dtgvScreenType.Size = new System.Drawing.Size(584, 459);
+            this.dtgvScreenType.Size = new System.Drawing.Size(480, 524);
             this.dtgvScreenType.TabIndex = 1;
             // 
             // ScreenTypeUC
@@ -213,7 +215,7 @@
             this.Controls.Add(this.panel1);
             this.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
             this.Name = "ScreenTypeUC";
-            this.Size = new System.Drawing.Size(925, 518);
+            this.Size = new System.Drawing.Size(838, 576);
             this.panel1.ResumeLayout(false);
             this.panel2.ResumeLayout(false);
             this.panel4.ResumeLayout(false);
