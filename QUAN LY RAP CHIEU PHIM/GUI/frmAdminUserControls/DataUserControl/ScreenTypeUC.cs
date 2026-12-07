@@ -11,6 +11,8 @@ namespace GUI.frmAdminUserControls.DataUserControl
         public ScreenTypeUC()
         {
             InitializeComponent();
+            GUI.UI.Theme.Apply(this);
+            AdminLayout.FitColumns(dtgvScreenType, 90);
             LoadScreenType();
         }
         void LoadScreenType()

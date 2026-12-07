@@ -12,6 +12,8 @@ namespace GUI.frmAdminUserControls.DataUserControl
         public CinemaUC()
         {
             InitializeComponent();
+            GUI.UI.Theme.Apply(this);
+            AdminLayout.FitColumns(dtgvCinema, 60);
             LoadCinema();
         }
 
@@ -125,6 +127,10 @@ namespace GUI.frmAdminUserControls.DataUserControl
         {
             string cinemaID = txtCinemaID.Text;
             DeleteCinema(cinemaID);
+            LoadCinemaList();
+        }
+        private void btnShowCinema_Click(object sender, EventArgs e)
+        {
             LoadCinemaList();
         }
     }

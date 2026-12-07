@@ -402,7 +402,7 @@
                             <Paragraph>
                               <TextRuns>
                                 <TextRun>
-                                  <Value>=FormatDateTime(First(Fields!NgayChieu.Value, "DataSetRevenue"),DateFormat.ShortDate)</Value>
+                                  <Value>=FormatDateTime(Fields!NgayChieu.Value,DateFormat.ShortDate)</Value>
                                   <Style />
                                 </TextRun>
                               </TextRuns>

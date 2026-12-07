@@ -12,6 +12,8 @@ namespace GUI.frmAdminUserControls.DataUserControl
         public TicketsUC()
         {
             InitializeComponent();
+            GUI.UI.Theme.Apply(this);
+            AdminLayout.FitColumns(dtgvTicket, 60);
             LoadAllListShowTimes();
         }
         void LoadAllListShowTimes()

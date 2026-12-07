@@ -65,14 +65,14 @@
             this.panel40.Dock = System.Windows.Forms.DockStyle.Top;
             this.panel40.Location = new System.Drawing.Point(0, 0);
             this.panel40.Name = "panel40";
-            this.panel40.Size = new System.Drawing.Size(1161, 52);
+            this.panel40.Size = new System.Drawing.Size(838, 52);
             this.panel40.TabIndex = 10;
             // 
             // btnShowGenre
             // 
-            this.btnShowGenre.Location = new System.Drawing.Point(246, 3);
+            this.btnShowGenre.Location = new System.Drawing.Point(328, 9);
             this.btnShowGenre.Name = "btnShowGenre";
-            this.btnShowGenre.Size = new System.Drawing.Size(75, 46);
+            this.btnShowGenre.Size = new System.Drawing.Size(96, 34);
             this.btnShowGenre.TabIndex = 3;
             this.btnShowGenre.Text = "Xem";
             this.btnShowGenre.UseVisualStyleBackColor = true;
@@ -80,9 +80,9 @@
             // 
             // btnUpdateGenre
             // 
-            this.btnUpdateGenre.Location = new System.Drawing.Point(165, 3);
+            this.btnUpdateGenre.Location = new System.Drawing.Point(120, 9);
             this.btnUpdateGenre.Name = "btnUpdateGenre";
-            this.btnUpdateGenre.Size = new System.Drawing.Size(75, 46);
+            this.btnUpdateGenre.Size = new System.Drawing.Size(96, 34);
             this.btnUpdateGenre.TabIndex = 2;
             this.btnUpdateGenre.Text = "Sửa";
             this.btnUpdateGenre.UseVisualStyleBackColor = true;
@@ -90,9 +90,9 @@
             // 
             // btnDeleteGenre
             // 
-            this.btnDeleteGenre.Location = new System.Drawing.Point(84, 3);
+            this.btnDeleteGenre.Location = new System.Drawing.Point(224, 9);
             this.btnDeleteGenre.Name = "btnDeleteGenre";
-            this.btnDeleteGenre.Size = new System.Drawing.Size(75, 46);
+            this.btnDeleteGenre.Size = new System.Drawing.Size(96, 34);
             this.btnDeleteGenre.TabIndex = 1;
             this.btnDeleteGenre.Text = "Xóa";
             this.btnDeleteGenre.UseVisualStyleBackColor = true;
@@ -100,9 +100,9 @@
             // 
             // btnInsertGenre
             // 
-            this.btnInsertGenre.Location = new System.Drawing.Point(3, 3);
+            this.btnInsertGenre.Location = new System.Drawing.Point(16, 9);
             this.btnInsertGenre.Name = "btnInsertGenre";
-            this.btnInsertGenre.Size = new System.Drawing.Size(75, 46);
+            this.btnInsertGenre.Size = new System.Drawing.Size(96, 34);
             this.btnInsertGenre.TabIndex = 0;
             this.btnInsertGenre.Text = "Thêm";
             this.btnInsertGenre.UseVisualStyleBackColor = true;
@@ -116,7 +116,7 @@
             this.panel1.Location = new System.Drawing.Point(0, 52);
             this.panel1.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
             this.panel1.Name = "panel1";
-            this.panel1.Size = new System.Drawing.Size(1161, 466);
+            this.panel1.Size = new System.Drawing.Size(838, 524);
             this.panel1.TabIndex = 11;
             // 
             // dtgvGenre
@@ -129,7 +129,7 @@
             this.dtgvGenre.Location = new System.Drawing.Point(0, 0);
             this.dtgvGenre.Name = "dtgvGenre";
             this.dtgvGenre.ReadOnly = true;
-            this.dtgvGenre.Size = new System.Drawing.Size(761, 466);
+            this.dtgvGenre.Size = new System.Drawing.Size(478, 524);
             this.dtgvGenre.TabIndex = 1;
             // 
             // panel2
@@ -139,34 +139,35 @@
             this.panel2.Controls.Add(this.panel38);
             this.panel2.Controls.Add(this.panel39);
             this.panel2.Dock = System.Windows.Forms.DockStyle.Right;
-            this.panel2.Location = new System.Drawing.Point(761, 0);
+            this.panel2.Location = new System.Drawing.Point(478, 0);
             this.panel2.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
             this.panel2.Name = "panel2";
-            this.panel2.Size = new System.Drawing.Size(400, 466);
+            this.panel2.Size = new System.Drawing.Size(360, 524);
             this.panel2.TabIndex = 0;
             // 
             // panel5
             // 
             this.panel5.Controls.Add(this.txtGenreDesc);
             this.panel5.Controls.Add(this.lblGenreDesc);
-            this.panel5.Location = new System.Drawing.Point(3, 106);
+            this.panel5.Location = new System.Drawing.Point(8, 100);
             this.panel5.Name = "panel5";
-            this.panel5.Size = new System.Drawing.Size(394, 148);
+            this.panel5.Size = new System.Drawing.Size(344, 150);
             this.panel5.TabIndex = 5;
             // 
             // txtGenreDesc
             // 
-            this.txtGenreDesc.Location = new System.Drawing.Point(66, 8);
+            this.txtGenreDesc.Location = new System.Drawing.Point(112, 9);
             this.txtGenreDesc.Multiline = true;
+            this.txtGenreDesc.Font = new System.Drawing.Font("Segoe UI", 10F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.txtGenreDesc.Name = "txtGenreDesc";
-            this.txtGenreDesc.Size = new System.Drawing.Size(307, 128);
+            this.txtGenreDesc.Size = new System.Drawing.Size(220, 130);
             this.txtGenreDesc.TabIndex = 1;
             // 
             // lblGenreDesc
             // 
             this.lblGenreDesc.AutoSize = true;
-            this.lblGenreDesc.Font = new System.Drawing.Font("Arial", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(163)));
-            this.lblGenreDesc.Location = new System.Drawing.Point(3, 9);
+            this.lblGenreDesc.Font = new System.Drawing.Font("Segoe UI", 10F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lblGenreDesc.Location = new System.Drawing.Point(3, 12);
             this.lblGenreDesc.Name = "lblGenreDesc";
             this.lblGenreDesc.Size = new System.Drawing.Size(60, 19);
             this.lblGenreDesc.TabIndex = 0;
@@ -176,23 +177,24 @@
             // 
             this.panel38.Controls.Add(this.txtGenreName);
             this.panel38.Controls.Add(this.lblGenreName);
-            this.panel38.Location = new System.Drawing.Point(3, 56);
+            this.panel38.Location = new System.Drawing.Point(8, 54);
             this.panel38.Name = "panel38";
-            this.panel38.Size = new System.Drawing.Size(394, 44);
+            this.panel38.Size = new System.Drawing.Size(344, 44);
             this.panel38.TabIndex = 4;
             // 
             // txtGenreName
             // 
-            this.txtGenreName.Location = new System.Drawing.Point(125, 8);
+            this.txtGenreName.Location = new System.Drawing.Point(112, 9);
+            this.txtGenreName.Font = new System.Drawing.Font("Segoe UI", 10F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.txtGenreName.Name = "txtGenreName";
-            this.txtGenreName.Size = new System.Drawing.Size(248, 20);
+            this.txtGenreName.Size = new System.Drawing.Size(220, 25);
             this.txtGenreName.TabIndex = 1;
             // 
             // lblGenreName
             // 
             this.lblGenreName.AutoSize = true;
-            this.lblGenreName.Font = new System.Drawing.Font("Arial", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(163)));
-            this.lblGenreName.Location = new System.Drawing.Point(3, 9);
+            this.lblGenreName.Font = new System.Drawing.Font("Segoe UI", 10F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lblGenreName.Location = new System.Drawing.Point(3, 12);
             this.lblGenreName.Name = "lblGenreName";
             this.lblGenreName.Size = new System.Drawing.Size(107, 19);
             this.lblGenreName.TabIndex = 0;
@@ -202,23 +204,24 @@
             // 
             this.panel39.Controls.Add(this.txtGenreID);
             this.panel39.Controls.Add(this.lblGenreID);
-            this.panel39.Location = new System.Drawing.Point(3, 6);
+            this.panel39.Location = new System.Drawing.Point(8, 8);
             this.panel39.Name = "panel39";
-            this.panel39.Size = new System.Drawing.Size(394, 44);
+            this.panel39.Size = new System.Drawing.Size(344, 44);
             this.panel39.TabIndex = 3;
             // 
             // txtGenreID
             // 
-            this.txtGenreID.Location = new System.Drawing.Point(125, 8);
+            this.txtGenreID.Location = new System.Drawing.Point(112, 9);
+            this.txtGenreID.Font = new System.Drawing.Font("Segoe UI", 10F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.txtGenreID.Name = "txtGenreID";
-            this.txtGenreID.Size = new System.Drawing.Size(248, 20);
+            this.txtGenreID.Size = new System.Drawing.Size(220, 25);
             this.txtGenreID.TabIndex = 1;
             // 
             // lblGenreID
             // 
             this.lblGenreID.AutoSize = true;
-            this.lblGenreID.Font = new System.Drawing.Font("Arial", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(163)));
-            this.lblGenreID.Location = new System.Drawing.Point(3, 9);
+            this.lblGenreID.Font = new System.Drawing.Font("Segoe UI", 10F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lblGenreID.Location = new System.Drawing.Point(3, 12);
             this.lblGenreID.Name = "lblGenreID";
             this.lblGenreID.Size = new System.Drawing.Size(100, 19);
             this.lblGenreID.TabIndex = 0;
@@ -233,7 +236,7 @@
             this.Controls.Add(this.panel40);
             this.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
             this.Name = "GenreUC";
-            this.Size = new System.Drawing.Size(1161, 518);
+            this.Size = new System.Drawing.Size(838, 576);
             this.panel40.ResumeLayout(false);
             this.panel1.ResumeLayout(false);
             ((System.ComponentModel.ISupportInitialize)(this.dtgvGenre)).EndInit();

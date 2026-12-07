@@ -11,12 +11,14 @@ namespace GUI.frmAdminUserControls
         public RevenueUC()
         {
             InitializeComponent();
+            GUI.UI.Theme.Apply(this);
+            AdminLayout.FitColumns(dtgvRevenue, 100);
             LoadRevenue();
         }
         void LoadRevenue()
         {
             LoadMovieIntoCombobox(cboSelectMovie);
-            LoadDateTimePickerRevenue();//Set "Từ ngày" & "Đến ngày ngày" về đầu tháng & cuối tháng
+            LoadDateTimePickerRevenue();// Set "from" / "to" dates to the first and last day of the current month
             LoadRevenue(cboSelectMovie.SelectedValue.ToString(), dtmFromDate.Value, dtmToDate.Value);
         }
         void LoadMovieIntoCombobox(ComboBox comboBox)

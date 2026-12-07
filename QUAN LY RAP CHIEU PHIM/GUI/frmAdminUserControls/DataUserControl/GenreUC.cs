@@ -12,6 +12,8 @@ namespace GUI.frmAdminUserControls.DataUserControl
         public GenreUC()
         {
             InitializeComponent();
+            GUI.UI.Theme.Apply(this);
+            AdminLayout.FitColumns(dtgvGenre, 90);
             LoadGenre();
         }
 

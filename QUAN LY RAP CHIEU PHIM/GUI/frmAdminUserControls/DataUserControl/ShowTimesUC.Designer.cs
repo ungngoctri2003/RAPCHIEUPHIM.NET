@@ -77,36 +77,39 @@
             this.panel54.Dock = System.Windows.Forms.DockStyle.Top;
             this.panel54.Location = new System.Drawing.Point(0, 0);
             this.panel54.Name = "panel54";
-            this.panel54.Size = new System.Drawing.Size(1161, 52);
+            this.panel54.Size = new System.Drawing.Size(838, 52);
             this.panel54.TabIndex = 10;
             // 
             // btnSearchShowtime
             // 
             this.btnSearchShowtime.Image = global::GUI.Properties.Resources.search_icon;
-            this.btnSearchShowtime.Location = new System.Drawing.Point(725, 24);
+            this.btnSearchShowtime.Location = new System.Drawing.Point(788, 9);
             this.btnSearchShowtime.Margin = new System.Windows.Forms.Padding(2);
+            this.btnSearchShowtime.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
             this.btnSearchShowtime.Name = "btnSearchShowtime";
-            this.btnSearchShowtime.Size = new System.Drawing.Size(20, 22);
+            this.btnSearchShowtime.Size = new System.Drawing.Size(34, 34);
             this.btnSearchShowtime.TabIndex = 7;
             this.btnSearchShowtime.UseVisualStyleBackColor = true;
             this.btnSearchShowtime.Click += new System.EventHandler(this.btnSearchShowtime_Click);
             // 
             // txtSearchShowtime
             // 
-            this.txtSearchShowtime.Location = new System.Drawing.Point(470, 24);
+            this.txtSearchShowtime.Location = new System.Drawing.Point(542, 12);
             this.txtSearchShowtime.Margin = new System.Windows.Forms.Padding(2);
             this.txtSearchShowtime.Multiline = true;
+            this.txtSearchShowtime.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
+            this.txtSearchShowtime.Font = new System.Drawing.Font("Segoe UI", 10F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.txtSearchShowtime.Name = "txtSearchShowtime";
-            this.txtSearchShowtime.Size = new System.Drawing.Size(252, 23);
+            this.txtSearchShowtime.Size = new System.Drawing.Size(240, 28);
             this.txtSearchShowtime.TabIndex = 6;
             this.txtSearchShowtime.Text = "Tìm theo tên phim...";
             this.txtSearchShowtime.KeyDown += new System.Windows.Forms.KeyEventHandler(this.txtSearchShowtime_KeyDown);
             // 
             // btnShowShowtime
             // 
-            this.btnShowShowtime.Location = new System.Drawing.Point(246, 3);
+            this.btnShowShowtime.Location = new System.Drawing.Point(328, 9);
             this.btnShowShowtime.Name = "btnShowShowtime";
-            this.btnShowShowtime.Size = new System.Drawing.Size(75, 46);
+            this.btnShowShowtime.Size = new System.Drawing.Size(96, 34);
             this.btnShowShowtime.TabIndex = 3;
             this.btnShowShowtime.Text = "Xem";
             this.btnShowShowtime.UseVisualStyleBackColor = true;
@@ -114,9 +117,9 @@
             // 
             // btnUpdateShowtime
             // 
-            this.btnUpdateShowtime.Location = new System.Drawing.Point(165, 3);
+            this.btnUpdateShowtime.Location = new System.Drawing.Point(120, 9);
             this.btnUpdateShowtime.Name = "btnUpdateShowtime";
-            this.btnUpdateShowtime.Size = new System.Drawing.Size(75, 46);
+            this.btnUpdateShowtime.Size = new System.Drawing.Size(96, 34);
             this.btnUpdateShowtime.TabIndex = 2;
             this.btnUpdateShowtime.Text = "Sửa";
             this.btnUpdateShowtime.UseVisualStyleBackColor = true;
@@ -124,9 +127,9 @@
             // 
             // btnDeleteShowtime
             // 
-            this.btnDeleteShowtime.Location = new System.Drawing.Point(84, 3);
+            this.btnDeleteShowtime.Location = new System.Drawing.Point(224, 9);
             this.btnDeleteShowtime.Name = "btnDeleteShowtime";
-            this.btnDeleteShowtime.Size = new System.Drawing.Size(75, 46);
+            this.btnDeleteShowtime.Size = new System.Drawing.Size(96, 34);
             this.btnDeleteShowtime.TabIndex = 1;
             this.btnDeleteShowtime.Text = "Xóa";
             this.btnDeleteShowtime.UseVisualStyleBackColor = true;
@@ -134,9 +137,9 @@
             // 
             // btnInsertShowtime
             // 
-            this.btnInsertShowtime.Location = new System.Drawing.Point(3, 3);
+            this.btnInsertShowtime.Location = new System.Drawing.Point(16, 9);
             this.btnInsertShowtime.Name = "btnInsertShowtime";
-            this.btnInsertShowtime.Size = new System.Drawing.Size(75, 46);
+            this.btnInsertShowtime.Size = new System.Drawing.Size(96, 34);
             this.btnInsertShowtime.TabIndex = 0;
             this.btnInsertShowtime.Text = "Thêm";
             this.btnInsertShowtime.UseVisualStyleBackColor = true;
@@ -150,7 +153,7 @@
             this.panel1.Location = new System.Drawing.Point(0, 52);
             this.panel1.Margin = new System.Windows.Forms.Padding(2);
             this.panel1.Name = "panel1";
-            this.panel1.Size = new System.Drawing.Size(1161, 466);
+            this.panel1.Size = new System.Drawing.Size(838, 524);
             this.panel1.TabIndex = 11;
             // 
             // dtgvShowtime
@@ -163,7 +166,7 @@
             this.dtgvShowtime.Location = new System.Drawing.Point(0, 0);
             this.dtgvShowtime.Name = "dtgvShowtime";
             this.dtgvShowtime.ReadOnly = true;
-            this.dtgvShowtime.Size = new System.Drawing.Size(845, 466);
+            this.dtgvShowtime.Size = new System.Drawing.Size(522, 524);
             this.dtgvShowtime.TabIndex = 1;
             // 
             // panel2
@@ -183,10 +186,10 @@
             this.panel2.Controls.Add(this.txtTicketPrice_Showtime);
             this.panel2.Controls.Add(this.txtShowtimeID);
             this.panel2.Dock = System.Windows.Forms.DockStyle.Right;
-            this.panel2.Location = new System.Drawing.Point(845, 0);
+            this.panel2.Location = new System.Drawing.Point(522, 0);
             this.panel2.Margin = new System.Windows.Forms.Padding(2);
             this.panel2.Name = "panel2";
-            this.panel2.Size = new System.Drawing.Size(316, 466);
+            this.panel2.Size = new System.Drawing.Size(316, 524);
             this.panel2.TabIndex = 0;
             // 
             // groupBox2
@@ -195,33 +198,33 @@
             this.groupBox2.Controls.Add(this.label6);
             this.groupBox2.Controls.Add(this.dtmShowtimeDate);
             this.groupBox2.Controls.Add(this.label5);
-            this.groupBox2.Font = new System.Drawing.Font("Times New Roman", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.groupBox2.Location = new System.Drawing.Point(10, 197);
+            this.groupBox2.Font = new System.Drawing.Font("Segoe UI", 10F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.groupBox2.Location = new System.Drawing.Point(12, 186);
             this.groupBox2.Margin = new System.Windows.Forms.Padding(2);
             this.groupBox2.Name = "groupBox2";
             this.groupBox2.Padding = new System.Windows.Forms.Padding(2);
-            this.groupBox2.Size = new System.Drawing.Size(287, 80);
+            this.groupBox2.Size = new System.Drawing.Size(290, 106);
             this.groupBox2.TabIndex = 28;
             this.groupBox2.TabStop = false;
             this.groupBox2.Text = "Thời gian chiếu";
             // 
             // dtmShowtimeTime
             // 
-            this.dtmShowtimeTime.CalendarFont = new System.Drawing.Font("Times New Roman", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.dtmShowtimeTime.Font = new System.Drawing.Font("Times New Roman", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.dtmShowtimeTime.CalendarFont = new System.Drawing.Font("Segoe UI", 10F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.dtmShowtimeTime.Font = new System.Drawing.Font("Segoe UI", 10F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.dtmShowtimeTime.Format = System.Windows.Forms.DateTimePickerFormat.Time;
-            this.dtmShowtimeTime.Location = new System.Drawing.Point(110, 45);
+            this.dtmShowtimeTime.Location = new System.Drawing.Point(104, 70);
             this.dtmShowtimeTime.Margin = new System.Windows.Forms.Padding(2);
             this.dtmShowtimeTime.Name = "dtmShowtimeTime";
             this.dtmShowtimeTime.ShowUpDown = true;
-            this.dtmShowtimeTime.Size = new System.Drawing.Size(163, 26);
+            this.dtmShowtimeTime.Size = new System.Drawing.Size(170, 25);
             this.dtmShowtimeTime.TabIndex = 14;
             // 
             // label6
             // 
             this.label6.AutoSize = true;
-            this.label6.Font = new System.Drawing.Font("Times New Roman", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label6.Location = new System.Drawing.Point(22, 50);
+            this.label6.Font = new System.Drawing.Font("Segoe UI", 10F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label6.Location = new System.Drawing.Point(14, 73);
             this.label6.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
             this.label6.Name = "label6";
             this.label6.Size = new System.Drawing.Size(39, 19);
@@ -230,20 +233,20 @@
             // 
             // dtmShowtimeDate
             // 
-            this.dtmShowtimeDate.CalendarFont = new System.Drawing.Font("Times New Roman", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.dtmShowtimeDate.Font = new System.Drawing.Font("Times New Roman", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.dtmShowtimeDate.CalendarFont = new System.Drawing.Font("Segoe UI", 10F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.dtmShowtimeDate.Font = new System.Drawing.Font("Segoe UI", 10F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.dtmShowtimeDate.Format = System.Windows.Forms.DateTimePickerFormat.Short;
-            this.dtmShowtimeDate.Location = new System.Drawing.Point(110, 16);
+            this.dtmShowtimeDate.Location = new System.Drawing.Point(104, 36);
             this.dtmShowtimeDate.Margin = new System.Windows.Forms.Padding(2);
             this.dtmShowtimeDate.Name = "dtmShowtimeDate";
-            this.dtmShowtimeDate.Size = new System.Drawing.Size(163, 26);
+            this.dtmShowtimeDate.Size = new System.Drawing.Size(170, 25);
             this.dtmShowtimeDate.TabIndex = 14;
             // 
             // label5
             // 
             this.label5.AutoSize = true;
-            this.label5.Font = new System.Drawing.Font("Times New Roman", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label5.Location = new System.Drawing.Point(22, 20);
+            this.label5.Font = new System.Drawing.Font("Segoe UI", 10F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label5.Location = new System.Drawing.Point(14, 39);
             this.label5.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
             this.label5.Name = "label5";
             this.label5.Size = new System.Drawing.Size(50, 19);
@@ -254,18 +257,19 @@
             // 
             this.cboFormatID_Showtime.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList;
             this.cboFormatID_Showtime.FormattingEnabled = true;
-            this.cboFormatID_Showtime.Location = new System.Drawing.Point(121, 58);
+            this.cboFormatID_Showtime.Location = new System.Drawing.Point(130, 46);
             this.cboFormatID_Showtime.Margin = new System.Windows.Forms.Padding(2);
+            this.cboFormatID_Showtime.Font = new System.Drawing.Font("Segoe UI", 10F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.cboFormatID_Showtime.Name = "cboFormatID_Showtime";
-            this.cboFormatID_Showtime.Size = new System.Drawing.Size(163, 21);
+            this.cboFormatID_Showtime.Size = new System.Drawing.Size(170, 25);
             this.cboFormatID_Showtime.TabIndex = 26;
             this.cboFormatID_Showtime.SelectedIndexChanged += new System.EventHandler(this.cboFormatID_Showtime_SelectedIndexChanged);
             // 
             // label3
             // 
             this.label3.AutoSize = true;
-            this.label3.Font = new System.Drawing.Font("Times New Roman", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label3.Location = new System.Drawing.Point(12, 60);
+            this.label3.Font = new System.Drawing.Font("Segoe UI", 10F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label3.Location = new System.Drawing.Point(12, 49);
             this.label3.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
             this.label3.Name = "label3";
             this.label3.Size = new System.Drawing.Size(106, 19);
@@ -276,17 +280,18 @@
             // 
             this.cboCinemaID_Showtime.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList;
             this.cboCinemaID_Showtime.FormattingEnabled = true;
-            this.cboCinemaID_Showtime.Location = new System.Drawing.Point(121, 157);
+            this.cboCinemaID_Showtime.Location = new System.Drawing.Point(130, 148);
             this.cboCinemaID_Showtime.Margin = new System.Windows.Forms.Padding(2);
+            this.cboCinemaID_Showtime.Font = new System.Drawing.Font("Segoe UI", 10F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.cboCinemaID_Showtime.Name = "cboCinemaID_Showtime";
-            this.cboCinemaID_Showtime.Size = new System.Drawing.Size(163, 21);
+            this.cboCinemaID_Showtime.Size = new System.Drawing.Size(170, 25);
             this.cboCinemaID_Showtime.TabIndex = 27;
             // 
             // label2
             // 
             this.label2.AutoSize = true;
-            this.label2.Font = new System.Drawing.Font("Times New Roman", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label2.Location = new System.Drawing.Point(12, 158);
+            this.label2.Font = new System.Drawing.Font("Segoe UI", 10F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label2.Location = new System.Drawing.Point(12, 151);
             this.label2.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
             this.label2.Name = "label2";
             this.label2.Size = new System.Drawing.Size(94, 19);
@@ -296,8 +301,8 @@
             // label7
             // 
             this.label7.AutoSize = true;
-            this.label7.Font = new System.Drawing.Font("Times New Roman", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label7.Location = new System.Drawing.Point(12, 301);
+            this.label7.Font = new System.Drawing.Font("Segoe UI", 10F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label7.Location = new System.Drawing.Point(12, 309);
             this.label7.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
             this.label7.Name = "label7";
             this.label7.Size = new System.Drawing.Size(58, 19);
@@ -307,8 +312,8 @@
             // label8
             // 
             this.label8.AutoSize = true;
-            this.label8.Font = new System.Drawing.Font("Times New Roman", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label8.Location = new System.Drawing.Point(12, 114);
+            this.label8.Font = new System.Drawing.Font("Segoe UI", 10F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label8.Location = new System.Drawing.Point(12, 117);
             this.label8.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
             this.label8.Name = "label8";
             this.label8.Size = new System.Drawing.Size(78, 19);
@@ -318,8 +323,8 @@
             // label4
             // 
             this.label4.AutoSize = true;
-            this.label4.Font = new System.Drawing.Font("Times New Roman", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label4.Location = new System.Drawing.Point(12, 88);
+            this.label4.Font = new System.Drawing.Font("Segoe UI", 10F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label4.Location = new System.Drawing.Point(12, 83);
             this.label4.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
             this.label4.Name = "label4";
             this.label4.Size = new System.Drawing.Size(47, 19);
@@ -329,8 +334,8 @@
             // label1
             // 
             this.label1.AutoSize = true;
-            this.label1.Font = new System.Drawing.Font("Times New Roman", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label1.Location = new System.Drawing.Point(12, 11);
+            this.label1.Font = new System.Drawing.Font("Segoe UI", 10F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label1.Location = new System.Drawing.Point(12, 15);
             this.label1.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
             this.label1.Name = "label1";
             this.label1.Size = new System.Drawing.Size(104, 19);
@@ -339,36 +344,40 @@
             // 
             // txtScreenTypeName_Showtime
             // 
-            this.txtScreenTypeName_Showtime.Location = new System.Drawing.Point(121, 111);
+            this.txtScreenTypeName_Showtime.Location = new System.Drawing.Point(130, 114);
             this.txtScreenTypeName_Showtime.Margin = new System.Windows.Forms.Padding(2);
+            this.txtScreenTypeName_Showtime.Font = new System.Drawing.Font("Segoe UI", 10F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.txtScreenTypeName_Showtime.Name = "txtScreenTypeName_Showtime";
             this.txtScreenTypeName_Showtime.ReadOnly = true;
-            this.txtScreenTypeName_Showtime.Size = new System.Drawing.Size(163, 20);
+            this.txtScreenTypeName_Showtime.Size = new System.Drawing.Size(170, 25);
             this.txtScreenTypeName_Showtime.TabIndex = 16;
             // 
             // txtMovieName_Showtime
             // 
-            this.txtMovieName_Showtime.Location = new System.Drawing.Point(121, 85);
+            this.txtMovieName_Showtime.Location = new System.Drawing.Point(130, 80);
             this.txtMovieName_Showtime.Margin = new System.Windows.Forms.Padding(2);
+            this.txtMovieName_Showtime.Font = new System.Drawing.Font("Segoe UI", 10F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.txtMovieName_Showtime.Name = "txtMovieName_Showtime";
             this.txtMovieName_Showtime.ReadOnly = true;
-            this.txtMovieName_Showtime.Size = new System.Drawing.Size(163, 20);
+            this.txtMovieName_Showtime.Size = new System.Drawing.Size(170, 25);
             this.txtMovieName_Showtime.TabIndex = 17;
             // 
             // txtTicketPrice_Showtime
             // 
-            this.txtTicketPrice_Showtime.Location = new System.Drawing.Point(121, 303);
+            this.txtTicketPrice_Showtime.Location = new System.Drawing.Point(130, 306);
             this.txtTicketPrice_Showtime.Margin = new System.Windows.Forms.Padding(2);
+            this.txtTicketPrice_Showtime.Font = new System.Drawing.Font("Segoe UI", 10F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.txtTicketPrice_Showtime.Name = "txtTicketPrice_Showtime";
-            this.txtTicketPrice_Showtime.Size = new System.Drawing.Size(163, 20);
+            this.txtTicketPrice_Showtime.Size = new System.Drawing.Size(170, 25);
             this.txtTicketPrice_Showtime.TabIndex = 18;
             // 
             // txtShowtimeID
             // 
-            this.txtShowtimeID.Location = new System.Drawing.Point(121, 11);
+            this.txtShowtimeID.Location = new System.Drawing.Point(130, 12);
             this.txtShowtimeID.Margin = new System.Windows.Forms.Padding(2);
+            this.txtShowtimeID.Font = new System.Drawing.Font("Segoe UI", 10F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.txtShowtimeID.Name = "txtShowtimeID";
-            this.txtShowtimeID.Size = new System.Drawing.Size(163, 20);
+            this.txtShowtimeID.Size = new System.Drawing.Size(170, 25);
             this.txtShowtimeID.TabIndex = 19;
             this.txtShowtimeID.TextChanged += new System.EventHandler(this.txtShowtimeID_TextChanged);
             // 
@@ -386,7 +395,7 @@
             this.Controls.Add(this.panel54);
             this.Margin = new System.Windows.Forms.Padding(2);
             this.Name = "ShowTimesUC";
-            this.Size = new System.Drawing.Size(1161, 518);
+            this.Size = new System.Drawing.Size(838, 576);
             this.panel54.ResumeLayout(false);
             this.panel54.PerformLayout();
             this.panel1.ResumeLayout(false);

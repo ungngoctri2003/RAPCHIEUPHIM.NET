@@ -11,6 +11,8 @@ namespace GUI.frmAdminUserControls
         public CustomerUC()
         {
             InitializeComponent();
+            GUI.UI.Theme.Apply(this);
+            AdminLayout.FitColumns(dtgvCustomer, 90);
             LoadCustomer();
         }
 
@@ -117,7 +119,7 @@ namespace GUI.frmAdminUserControls
 			if (e.KeyCode == Keys.Enter)
 			{
 				btnSearchCus.PerformClick();
-				e.SuppressKeyPress = true;//Tắt tiếng *ting của windows
+				e.SuppressKeyPress = true;// Suppress the Windows "ding" sound
 			}
 		}
 	}
